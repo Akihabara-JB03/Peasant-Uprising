@@ -1,4 +1,5 @@
 using PeasantUprising.Core;
+using PeasantUprising.Graphics;
 class Game
 {
     static void Main()
@@ -15,5 +16,6 @@ class Game
                 }
             }
         }
+        Renderer.cg();
     }
 }
