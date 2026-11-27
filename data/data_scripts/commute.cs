@@ -68,7 +68,7 @@ public class CDS /*Commute Data Script*/
             new CD(-2, 2)
         ];
     }
-    public List<(int X, int Y)> CPL(int x, int y) /*Change Position List*/
+    public List<(int X, int Y)> CPL(int x, int y,int kind) /*Change Position List*/
     {
 
     }
