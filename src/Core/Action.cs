@@ -7,9 +7,6 @@ using System.Linq;
 
 public class GA // Game Action
 {
-    public string SaveDirectory { get; } = Environment.GetFolderPath(
-        Environment.SpecialFolder.LocalApplicationData
-    );
     public GA()
     {
         
