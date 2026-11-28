@@ -1,0 +1,16 @@
+body {
+    margin: 0 auto;
+}
+header {
+    background-color: lightblue;
+    color: azure;
+    padding: 20px;
+}
+header a {
+    display: inline;
+    padding-right: 40px;
+}
+header h1 {
+    display: inline;
+    padding-right: 40px;
+}
