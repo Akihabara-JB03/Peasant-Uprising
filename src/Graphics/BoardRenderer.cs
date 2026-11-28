@@ -1,6 +1,4 @@
 using Raylib_cs;
-using PeasantUprising.Core;
-
 namespace PeasantUprising.Graphics;
 
 public class Renderer
@@ -18,8 +16,9 @@ public class Renderer
         //Game Loop
         gl:
             Raylib.BeginDrawing();
-            Raylib.ClearBackground(Color.Gray);
-            Raylib.DrawText("Peasant Uprising",screenwidth / 2 - 16,screenheight - (32 * 24),32,Color.Black);
+            Raylib.ClearBackground(Color.White);
+            int textWidth = Raylib.MeasureText("Peasant Uprising", 32);
+            Raylib.DrawText("Peasant Uprising",(screenwidth - textWidth) / 2,screenheight - (32 * 24),32,Color.Black);
             Raylib.DrawFPS(15, 15);
             Raylib.EndDrawing();
             if (!Raylib.WindowShouldClose())

@@ -1,4 +1,5 @@
-public class CDS /*Commute Data Script*/
+using System.Linq;
+static public class CDS /*Commute Data Script*/
 {
     /*
         privateやpublicから始まるところを消さないでください。
@@ -16,8 +17,8 @@ public class CDS /*Commute Data Script*/
             DY = dy;
         }
     }
-    private Dictionary<int, List<CD>> CDD /*Commute Data Dictionary*/ = new Dictionary<int, List<CD>>();
-    public CDS(int x)
+    static private Dictionary<int, List<CD>> CDD /*Commute Data Dictionary*/ = new Dictionary<int, List<CD>>();
+    static public void CDD_Setting(int x)
     {
         CDD[0x02] = [
             new CD(1,1),
@@ -47,7 +48,7 @@ public class CDS /*Commute Data Script*/
             new CD(-1,0)
         ];
         CDD[0x09] = [
-            new CD(0,x == 0 ? 1 : x)
+            new CD(0,x == 0 ? 1 : x),
         ];
         CDD[0x0A] = [
             new CD(1, 0),
@@ -68,8 +69,8 @@ public class CDS /*Commute Data Script*/
             new CD(-2, 2)
         ];
     }
-    public List<(int X, int Y)> CPL(int x, int y,int kind) /*Change Position List*/
+    static public List<(int X, int Y)> CPL(int x, int y,int kind) /*Change Position List*/
     {
-
+        return CDD[kind].Select(cd => (x + cd.DX,y + cd.DY)).ToList();
     }
 }
