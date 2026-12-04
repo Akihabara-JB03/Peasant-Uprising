@@ -1,9 +1,8 @@
-namespace PeasantUprising.Core;
 using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using System.Reflection;
 using System.Linq;
-
+namespace PeasantUprising.Core;
 
 public class GA // Game Action
 {
